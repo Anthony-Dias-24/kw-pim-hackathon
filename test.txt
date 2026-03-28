@@ -1,0 +1,5 @@
+{
+  "name": "Running Shoes",
+  "raw_description": "Lightweight sports shoes for daily use",
+  "price": 1999
+}
